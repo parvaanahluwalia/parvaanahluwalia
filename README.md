@@ -4,8 +4,9 @@ I'm a student who likes figuring out how things work, mostly through robotics an
 
 ## Projects
 
+- **[EV3 and Arduino projects](https://github.com/parvaanahluwalia/ev3-arduino-projects) (2025–26):** three LEGO EV3 robots in Python and a six-key Arduino piano.
+- **WRO RoboSports (2026):** I was the builder in our team of three. We reached the round of 16 at the International Final.
 - **Cozmo Clench (2025):** team robot; I worked on the code. Write-up coming.
-- **WRO RoboSports (2026):** our team is heading to the International Final in December.
 
 ## Interests
 
